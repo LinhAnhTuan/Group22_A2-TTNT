@@ -1,0 +1,60 @@
+version: "3.1"
+
+rules:
+
+- rule: Chào hỏi
+  steps:
+    - intent: chao_hoi
+    - action: utter_chao_hoi
+
+- rule: Tạm biệt
+  steps:
+    - intent: tam_biet
+    - action: utter_tam_biet
+
+- rule: Giới thiệu trường
+  steps:
+    - intent: hoi_gioi_thieu_truong
+    - action: utter_hoi_gioi_thieu_truong
+
+- rule: Hỏi ngành đào tạo
+  steps:
+    - intent: hoi_nganh_dao_tao
+    - action: utter_hoi_nganh_dao_tao
+
+- rule: Hỏi tuyển sinh
+  steps:
+    - intent: hoi_tuyen_sinh
+    - action: utter_hoi_tuyen_sinh
+
+- rule: Hỏi lịch học
+  steps:
+    - intent: hoi_lich_hoc
+    - action: utter_hoi_lich_hoc
+    # Hoặc dùng custom action nếu cần gọi CSDL:
+    # - action: action_lich_hoc
+
+- rule: Hỏi học phí
+  steps:
+    - intent: hoi_hoc_phi
+    - action: utter_hoi_hoc_phi
+
+- rule: Hỏi phòng ban
+  steps:
+    - intent: hoi_phong_ban
+    - action: utter_hoi_phong_ban
+
+- rule: Hỏi liên hệ
+  steps:
+    - intent: hoi_lien_he
+    - action: utter_hoi_lien_he
+
+- rule: Hỏi sự kiện
+  steps:
+    - intent: hoi_su_kien
+    - action: utter_hoi_su_kien
+
+- rule: Hỏi hỗ trợ kỹ thuật
+  steps:
+    - intent: hoi_ho_tro_ky_thuat
+    - action: utter_hoi_ho_tro_ky_thuat

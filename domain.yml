@@ -1,0 +1,55 @@
+version: "3.1"
+
+intents:
+  - chao_hoi
+  - tam_biet
+  - hoi_gioi_thieu_truong
+  - hoi_nganh_dao_tao
+  - hoi_tuyen_sinh
+  - hoi_lich_hoc
+  - hoi_hoc_phi
+  - hoi_phong_ban
+  - hoi_lien_he
+  - hoi_su_kien
+  - hoi_ho_tro_ky_thuat
+  - nganh
+
+responses:
+  utter_chao_hoi:
+    - text: "Xin chào, mình là chatbot của HPU2. Bạn cần hỗ trợ về thông tin nào?"
+
+  utter_tam_biet:
+    - text: "Tạm biệt, chúc bạn một ngày tốt lành!"
+
+  utter_hoi_gioi_thieu_truong:
+    - text: "Trường Đại học Sư phạm Hà Nội 2 (HPU2) là cơ sở đào tạo sư phạm hàng đầu, thành lập năm 1967, đặt tại Vĩnh Phúc."
+
+  utter_hoi_nganh_dao_tao:
+    - text: "HPU2 có nhiều ngành đào tạo như: Toán, Văn, Lý, Hóa, CNTT, Giáo dục Tiểu học, Giáo dục Mầm non..."
+    - text: "Bạn có thể xem chi tiết tại website: https://www.hpu2.edu.vn/vi-VN/chuong-trinh-dao-tao-dai-hoc-chinh-quy"
+
+  utter_hoi_tuyen_sinh:
+    - text: "Thông tin tuyển sinh HPU2 được đăng tải trên website: https://tuyensinh.hpu2.edu.vn/. Bạn có thể xem điểm chuẩn và hồ sơ chi tiết tại đây."
+
+  utter_hoi_lich_hoc:
+    - text: "Lịch học, lịch thi được công bố trên cổng thông tin đào tạo: http://tinchi.hpu2.edu.vn/."
+
+
+  utter_hoi_hoc_phi:
+    - text: "Học phí trung bình khoảng 500k/tín chỉ, tùy ngành. Bạn có thể đóng trực tiếp tại ngân hàng hoặc qua cổng thanh toán online."
+    - text: "Bạn có thể xem học phí của mình tại trang: http://tinchi.hpu2.edu.vn/"
+
+  utter_hoi_phong_ban:
+    - text: "Phòng Đào tạo: tầng 2 nhà A2. Phòng CTSV: tầng 1 nhà A1. Bạn cần phòng nào cụ thể?"
+
+  utter_hoi_lien_he:
+    - text: "Địa chỉ: Số 32 Nguyễn Văn Linh, Phúc Yên, Vĩnh Phúc. Điện thoại: (0211) 3863 049. Website: http://hpu2.edu.vn"
+
+  utter_hoi_su_kien:
+    - text: "Thông tin sự kiện và hoạt động được cập nhật trên website HPU2 và fanpage Facebook của trường."
+    - text: "Bạn có thể truy cập website: https://www.hpu2.edu.vn/vi-VN/tin-tuc để xem tin tức mới nhất"
+
+  utter_hoi_ho_tro_ky_thuat:
+    - text: "Bạn có thể liên hệ Trung tâm CNTT tại tầng 4 nhà A3 để được hỗ trợ về LMS, email, wifi."
+actions:
+  - action_lich_hoc

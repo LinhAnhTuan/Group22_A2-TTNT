@@ -1,0 +1,36 @@
+{
+  "lookup": {
+    "rules": {
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_hoc_phi\"}}]": "utter_hoi_hoc_phi",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_hoc_phi\"}}, {\"prev_action\": {\"action_name\": \"utter_hoi_hoc_phi\"}, \"user\": {\"intent\": \"hoi_hoc_phi\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_tuyen_sinh\"}}]": "utter_hoi_tuyen_sinh",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_tuyen_sinh\"}}, {\"prev_action\": {\"action_name\": \"utter_hoi_tuyen_sinh\"}, \"user\": {\"intent\": \"hoi_tuyen_sinh\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_gioi_thieu_truong\"}}]": "utter_hoi_gioi_thieu_truong",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_gioi_thieu_truong\"}}, {\"prev_action\": {\"action_name\": \"utter_hoi_gioi_thieu_truong\"}, \"user\": {\"intent\": \"hoi_gioi_thieu_truong\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_su_kien\"}}]": "utter_hoi_su_kien",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_su_kien\"}}, {\"prev_action\": {\"action_name\": \"utter_hoi_su_kien\"}, \"user\": {\"intent\": \"hoi_su_kien\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_lien_he\"}}]": "utter_hoi_lien_he",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_lien_he\"}}, {\"prev_action\": {\"action_name\": \"utter_hoi_lien_he\"}, \"user\": {\"intent\": \"hoi_lien_he\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"tam_biet\"}}]": "utter_tam_biet",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"tam_biet\"}}, {\"prev_action\": {\"action_name\": \"utter_tam_biet\"}, \"user\": {\"intent\": \"tam_biet\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_ho_tro_ky_thuat\"}}]": "utter_hoi_ho_tro_ky_thuat",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_ho_tro_ky_thuat\"}}, {\"prev_action\": {\"action_name\": \"utter_hoi_ho_tro_ky_thuat\"}, \"user\": {\"intent\": \"hoi_ho_tro_ky_thuat\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_lich_hoc\"}}]": "utter_hoi_lich_hoc",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_lich_hoc\"}}, {\"prev_action\": {\"action_name\": \"utter_hoi_lich_hoc\"}, \"user\": {\"intent\": \"hoi_lich_hoc\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_phong_ban\"}}]": "utter_hoi_phong_ban",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_phong_ban\"}}, {\"prev_action\": {\"action_name\": \"utter_hoi_phong_ban\"}, \"user\": {\"intent\": \"hoi_phong_ban\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"chao_hoi\"}}]": "utter_chao_hoi",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"chao_hoi\"}}, {\"prev_action\": {\"action_name\": \"utter_chao_hoi\"}, \"user\": {\"intent\": \"chao_hoi\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_nganh_dao_tao\"}}]": "utter_hoi_nganh_dao_tao",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"hoi_nganh_dao_tao\"}}, {\"prev_action\": {\"action_name\": \"utter_hoi_nganh_dao_tao\"}, \"user\": {\"intent\": \"hoi_nganh_dao_tao\"}}]": "action_listen"
+    },
+    "rule_only_slots": [],
+    "rule_only_loops": [],
+    "rules_for_loop_unhappy_path": {},
+    "rules_not_in_stories": [
+      "predicting default action with intent restart",
+      "predicting default action with intent back",
+      "predicting default action with intent session_start"
+    ]
+  }
+}

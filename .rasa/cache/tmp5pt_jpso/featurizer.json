@@ -1,0 +1,59 @@
+{
+  "type": "MaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "back": 0,
+        "chao_hoi": 1,
+        "hoi_gioi_thieu_truong": 2,
+        "hoi_ho_tro_ky_thuat": 3,
+        "hoi_hoc_phi": 4,
+        "hoi_lich_hoc": 5,
+        "hoi_lien_he": 6,
+        "hoi_nganh_dao_tao": 7,
+        "hoi_phong_ban": 8,
+        "hoi_su_kien": 9,
+        "hoi_tuyen_sinh": 10,
+        "nlu_fallback": 11,
+        "out_of_scope": 12,
+        "restart": 13,
+        "session_start": 14,
+        "tam_biet": 15
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "action_lich_hoc": 13,
+        "utter_chao_hoi": 14,
+        "utter_hoi_gioi_thieu_truong": 15,
+        "utter_hoi_ho_tro_ky_thuat": 16,
+        "utter_hoi_hoc_phi": 17,
+        "utter_hoi_lich_hoc": 18,
+        "utter_hoi_lien_he": 19,
+        "utter_hoi_nganh_dao_tao": 20,
+        "utter_hoi_phong_ban": 21,
+        "utter_hoi_su_kien": 22,
+        "utter_hoi_tuyen_sinh": 23,
+        "utter_tam_biet": 24
+      },
+      "entities": {},
+      "slots": {},
+      "active_loop": {}
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

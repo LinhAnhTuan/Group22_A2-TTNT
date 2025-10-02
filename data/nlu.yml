@@ -1,0 +1,94 @@
+version: "3.1"
+
+nlu:
+
+- intent: chao_hoi
+  examples: |
+    - xin chào
+    - chào bạn
+    - hello
+    - hi
+    - chào buổi sáng
+    - chào buổi chiều
+    - alo
+
+- intent: tam_biet
+  examples: |
+    - tạm biệt
+    - chào tạm biệt
+    - bye
+    - hẹn gặp lại
+    - goodbye
+    - mình đi đây
+
+- intent: hoi_gioi_thieu_truong
+  examples: |
+    - giới thiệu về trường HPU2
+    - trường đại học sư phạm Hà Nội 2 là gì
+    - thông tin về HPU2
+    - trường HPU2 ở đâu
+    - trường mình thành lập năm nào
+
+- intent: hoi_nganh_dao_tao
+  examples: |
+    - trường có những ngành đào tạo nào
+    - HPU2 đào tạo những ngành gì
+    - ngành học ở HPU2
+    - cho tôi biết ngành học
+    - trường có đào tạo CNTT không
+
+- intent: hoi_tuyen_sinh
+  examples: |
+    - thông tin tuyển sinh của trường
+    - điểm chuẩn HPU2
+    - hồ sơ tuyển sinh
+    - cách nộp hồ sơ vào HPU2
+    - khi nào trường tuyển sinh
+
+- intent: hoi_lich_hoc
+  examples: |
+    - lịch học kỳ này
+    - xem lịch học ở đâu
+    - lịch thi HPU2
+    - cho tôi biết thời khóa biểu
+    - lịch giảng dạy của trường
+
+- intent: hoi_hoc_phi
+  examples: |
+    - học phí bao nhiêu
+    - trường thu học phí thế nào
+    - học phí HPU2
+    - học phí một tín chỉ
+    - đóng tiền học ở đâu
+
+- intent: hoi_phong_ban
+  examples: |
+    - phòng đào tạo ở đâu
+    - phòng CTSV
+    - liên hệ phòng công tác sinh viên
+    - cho tôi biết vị trí phòng ban
+    - phòng hành chính nằm ở đâu
+
+- intent: hoi_lien_he
+  examples: |
+    - địa chỉ trường HPU2
+    - số điện thoại liên hệ
+    - email của trường
+    - liên hệ trường bằng cách nào
+    - website chính thức HPU2
+
+- intent: hoi_su_kien
+  examples: |
+    - sự kiện của trường
+    - hoạt động sắp tới
+    - tin tức HPU2
+    - trường có hội thảo nào không
+    - sự kiện sinh viên
+
+- intent: hoi_ho_tro_ky_thuat
+  examples: |
+    - tôi bị lỗi đăng nhập LMS
+    - không vào được wifi
+    - cần hỗ trợ email trường
+    - lỗi hệ thống
+    - liên hệ hỗ trợ CNTT

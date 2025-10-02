@@ -1,0 +1,13 @@
+# Bỏ qua thư mục môi trường ảo
+venv/
+
+# Bỏ qua cache & file tạm
+__pycache__/
+*.pyc
+*.pyd
+*.dll
+*.so
+*.log
+
+# Bỏ mô hình nặng (nếu có)
+models/
