@@ -1,0 +1,3 @@
+
+Chạy lệnh sau để cài lại môi trường 
+pip install -r requirements.txt
